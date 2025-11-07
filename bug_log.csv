@@ -1,0 +1,5 @@
+Missing `csv` import.
+Undefined `BUG_LOG_FILE` variable.
+Over-engineered CSV usage
+Missing semicolon in `int`
+Unused variable `c`
